@@ -1,0 +1,36 @@
+{
+  "url": "https://example.com",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "schedule": {
+    "month": 12,
+    "day": 25,
+    "hour": 9,
+    "minute": 0,
+    "second": 0,
+    "preopen_seconds": 15,
+    "refresh_before_seconds": 1.0
+  },
+  "pick": {
+    "month": "12",
+    "day": "25",
+    "time": "09:00"
+  },
+  "colors": {
+    "enter_rgb": [40, 120, 255],
+    "target_rgb": [255, 80, 80],
+    "tolerance": 25,
+    "scale": 0.5,
+    "row_height": 30
+  },
+  "regions": {
+    "enter": [800, 500, 1250, 780],
+    "target": [100, 150, 1100, 750],
+    "next_pos": [1120, 720]
+  },
+  "enter_timeout_sec": 10.0,
+  "max_final_loops": 20,
+  "loop_wait_ms": 200
+}
